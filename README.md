@@ -86,7 +86,7 @@ A self-hosted, privacy-focused alternative to cloud RAG platforms like ChatGPT E
 
 ```bash
 # Clone repository
-git clone https://github.com/your-org/aws-private-rag.git
+git clone https://github.com/psadigh91/PrivateRAGForMidMarket.git
 cd aws-private-rag
 
 # Start all services
@@ -529,7 +529,7 @@ Inspired by the need for privacy-first AI tools in regulated industries.
 - 📖 **Documentation:** [docs/](docs/)
 - 🐛 **Bug Reports:** [GitHub Issues](https://github.com/your-org/aws-private-rag/issues)
 - 💬 **Discussions:** [GitHub Discussions](https://github.com/your-org/aws-private-rag/discussions)
-- 📧 **Email:** support@example.com
+- 📧 **Email:** psadigh91@gmail.com
 
 ---
 
@@ -552,15 +552,7 @@ Inspired by the need for privacy-first AI tools in regulated industries.
 - ⏳ Real-time collaboration
 - ⏳ Knowledge graph visualization
 - ⏳ Auto-tagging and categorization
-
 ---
-
-## ⭐ Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=your-org/aws-private-rag&type=Date)](https://star-history.com/#your-org/aws-private-rag&Date)
-
----
-
 **Built with ❤️ for the open-source community**
 
 *Making AI private, secure, and accessible to everyone.*
